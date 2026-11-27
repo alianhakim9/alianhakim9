@@ -3,7 +3,7 @@
 Full-Stack Web Developer berbasis di Bandung, Indonesia. Berpengalaman membangun sistem web modern, platform multi-tenant yang aman dan efisien
 
 ---
-**Fokus Saat Ini:** Mengelola dan mengembangkan sistem manajemen mitra berbasis web, integrasi antar third-party serta optimasi dan modernisasi ekosistem management kemitraan internal
+**Fokus Saat Ini:** Mengelola dan mengembangkan sistem manajemen mitra internal dan ERP berbasis web, integrasi antar third-party serta optimasi dan modernisasi ekosistem manajeme kemitraan internal
 
 ---
 
