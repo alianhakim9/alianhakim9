@@ -5,7 +5,6 @@
 
 [![Location](https://img.shields.io/badge/Location-Bandung%2C%20Indonesia-blue?style=flat-square&logo=googlemaps&logoColor=white)](#)
 [![Focus](https://img.shields.io/badge/Focus-Enterprise%20ERP%20%26%20Multi--Tenant%20Systems-007acc?style=flat-square)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alian_Hakim-0A66C2?style=flat-square&logo=linkedin)](#)
 
 ---
 
